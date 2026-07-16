@@ -73,12 +73,12 @@ Tampilan menggunakan **Bootstrap 5** dengan komponen cards, tables, badges, dan 
 
 | Halaman | Screenshot |
 | :--- | :--- |
-| Login | ![Login](public/build/assets/images/Screenshot%202026-07-16%20125720.png) |
-| Register | ![Register](public/build/assets/images/Screenshot%202026-07-16%20125811.png) |
-| Dashboard | ![Dashboard](public/build/assets/images/Screenshot%202026-07-16%20125819.png) |
-| Daftar Tugas | ![Daftar Tugas](public/build/assets/images/Screenshot%202026-07-16%20125831.png) |
-| Edit Tugas | ![Edit](public/build/assets/images/Screenshot%202026-07-16%20125842.png) |
-| Filter Status | ![Filter](public/build/assets/images/Screenshot%202026-07-16%20125853.png) |
+| Login | ![Login](public/assets/images/Screenshot%202026-07-16%20125720.png) |
+| Register | ![Register](public/assets/images/Screenshot%202026-07-16%20125811.png) |
+| Dashboard | ![Dashboard](public/assets/images/Screenshot%202026-07-16%20125819.png) |
+| Daftar Tugas | ![Daftar Tugas](public/assets/images/Screenshot%202026-07-16%20125831.png) |
+| Edit Tugas | ![Edit](public/assets/images/Screenshot%202026-07-16%20125842.png) |
+| Filter Status | ![Filter](public/assets/images/Screenshot%202026-07-16%20125853.png) |
 
 ## Instalasi
 
